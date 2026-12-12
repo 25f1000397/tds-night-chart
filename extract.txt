@@ -1,0 +1,3 @@
+Extraction performed via Playwright browser automation.
+Assignment: TEST
+Entries extracted: 1
